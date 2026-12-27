@@ -13,7 +13,7 @@ I delivered a Power BI report that meets **all 17 client requirements**: a home 
 **🔗 Live dashboard:** [Open the interactive report](https://shorturl.at/PG8mW)>
 <sub>Tip: use Ctrl + click (Cmd + click on Mac) to open it in a new tab.</sub>
 
-**🎬 Video walkthrough:** [Watch on YouTube](https://youtu.be/5nqFrMR0U94)
+**🎬 Video walkthrough:** [Watch on YouTube](https://youtu.be/gHv3atM0jjw)
 
 ---
 
